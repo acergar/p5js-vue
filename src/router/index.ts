@@ -5,8 +5,8 @@ import EjemploUno from "../components/EjemploUno.vue";
 import EjemploDos from "../components/EjemploDos.vue";
 
 export const links = [
-  { name: "Ejemplo 1", to: "ejmplo-1", component: EjemploUno },
-  { name: "Ejemplo 2", to: "ejmplo-2", component: EjemploDos },
+  { name: "Ejemplo 1", to: "ejemplo-1", component: EjemploUno },
+  { name: "Ejemplo 2", to: "ejemplo-2", component: EjemploDos },
 ]
 
 export const router = createRouter({

@@ -23,7 +23,10 @@ import { links } from '../router';
     <div class="flex-1 flex flex-col min-h-0 border border-gray-200 bg-white pt-5 pb-4 overflow-y-auto px-1">
       <ul class="space-y-2 pb-2 pl-4">
         <li v-for="link in links" :key="link.to">
-          <RouterLink :to="`/${link.to}`">
+          <RouterLink
+            :to="`/${link.to}`"
+            active-class="font-semibold text-blue-600"
+          >
             {{ link.name }}
           </RouterLink>
         </li>
@@ -31,7 +34,7 @@ import { links } from '../router';
     </div>
   </aside>
 
-  <div class="pt-14 min-h-[calc(100vh-50px)] w-full bg-gray-200 relative overflow-y-auto lg:ml-56">
+  <div class="pt-14 min-h-[calc(100vh-50px)] lg:w-[calc(100%-14rem)] w-full bg-gray-200 relative overflow-y-auto lg:ml-56">
     <RouterView />
   </div>
 </template>
