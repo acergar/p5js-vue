@@ -28,7 +28,6 @@ const { continens } = useP5((p: p5) => {
         p.vertex(225, 600)
         p.endShape()
 
-        // Flor amarilla
         p.fill(255, 255, 100)
         p.ellipse(135, 554, 9, 10)
         p.ellipse(141, 560, 10, 9)
@@ -36,7 +35,6 @@ const { continens } = useP5((p: p5) => {
         p.fill(220, 120, 20)
         p.ellipse(135, 560, 9, 9)
 
-        // Flor rosa
         p.fill(240, 140, 200);
         p.ellipse(600, 500, 12, 9)
         p.ellipse(600, 500, 12, 9)
@@ -45,7 +43,6 @@ const { continens } = useP5((p: p5) => {
         p.fill(255, 230, 100)
         p.ellipse(600, 505, 9, 9)
 
-        // Briznas de hierba
         p.stroke(60, 120, 50)
         p.strokeWeight(2)
         p.line(705, 440, 700, 425)

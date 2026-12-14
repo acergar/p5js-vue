@@ -35,7 +35,7 @@ const { continens } = useP5((p: p5) => {
         if (locV > p.height) locV = -100
 
         if (p.mouseX > 70 && p.mouseX < 170 && p.mouseY > locV && p.mouseY < locV + 100) {
-            salutatio = 'Buenas días'
+            salutatio = 'Buenos días'
             colorFundi = p.lerpColor(colorFundi, mane, 0.06)
 
         } else if (p.mouseX > 520 && p.mouseX < 620 && p.mouseY > 250 && p.mouseY < 350) {
